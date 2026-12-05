@@ -1,0 +1,52 @@
+{
+  "autores": [
+    {
+      "id": 1,
+      "nome": "Machado de Assis"
+    },
+    {
+      "id": 2,
+      "nome": "Antoine de Saint-Exupéry"
+    },
+    {
+      "id": 3,
+      "nome": "Jorge Amado"
+    }
+  ],
+  "livros": [
+    {
+      "id": 1,
+      "titulo": "Dom Casmurro",
+      "autor_id": 1
+    },
+    {
+      "id": 2,
+      "titulo": "O Pequeno Príncipe",
+      "autor_id": 2
+    },
+    {
+      "id": 3,
+      "titulo": "Capitães da Areia",
+      "autor_id": 3
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Ana (exemplo)"
+    },
+    {
+      "id": 2,
+      "nome": "Pedro (exemplo)"
+    }
+  ],
+  "emprestimos": [
+    {
+      "id": 1,
+      "livro_id": 1,
+      "usuario_id": 1,
+      "inicio": "2026-12-05",
+      "devolucao": ""
+    }
+  ]
+}

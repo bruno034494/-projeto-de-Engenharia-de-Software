@@ -1,0 +1,14 @@
+BIBLIOTECA - IF BAIANO
+Projeto de Engenharia de Software | Professor Clayton Cirqueira
+
+1. Extraia todos os arquivos ZIP para a mesma pasta.
+2. Instale Python 3 (https://www.python.org/downloads/), com Tcl/Tk e a opcao Add Python to PATH.
+3. No Windows, abra Abrir_Biblioteca.bat com dois cliques.
+   Alternativa: abra o terminal na pasta e execute python biblioteca_interface.py
+4. Na tela inicial, clique em Carregar dados de exemplo para testar com dados ficticios.
+5. Use as telas Livros, Usuarios e Emprestimos para cadastrar, emprestar e devolver.
+
+Os dados sao salvos em biblioteca_dados.json na mesma pasta do programa.
+A nova interface usa as mesmas classes e formato JSON da versao anterior.
+Testes das regras: python biblioteca_interface.py --teste
+Testes da interface executados em ambiente grafico virtual Linux, nao em Windows.
